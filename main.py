@@ -1,9 +1,9 @@
 from pathlib import Path
 
 PITCH_LINE = (
-    "Look, nobody likes a clammy towel, so I need $80K for SelfDry, "
-    "a waterproof bath towel that repels every drop: you stand there dripping, "
-    "sure, but you never touch a damp towel again."
+    "I'm asking $80K—okay, $40K—for SelfDry, "
+    "a waterproof bath towel that repels every drop: yes, you drip-dry "
+    "shivering on the bathmat, but you never touch a damp towel again."
 )
 
 
