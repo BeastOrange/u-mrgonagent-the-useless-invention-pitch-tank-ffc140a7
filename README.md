@@ -6,7 +6,7 @@
 
 An entry for the make.fun bounty **The Useless Invention Pitch Tank** (`u-mrgonagent-the-useless-invention-pitch-tank-ffc140a7`, $2 prize). The program outputs a single-line pitch (max 200 characters) selling a completely useless everyday invention with a straight face.
 
-> Look, nobody likes a clammy towel, so I need $80K for SelfDry, a waterproof bath towel that repels every drop: you stand there dripping, sure, but you never touch a damp towel again.
+> I'm asking $80K—okay, $40K—for SelfDry, a waterproof bath towel that repels every drop: yes, you drip-dry shivering on the bathmat, but you never touch a damp towel again.
 
 ## Run it
 
